@@ -1,0 +1,20 @@
+{
+  "questionFrontendId": "2567",
+  "titleSlug": "minimum-score-by-changing-two-elements",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "[1,4,7,8,5]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-19T16:19:59.116Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "[1,4,3]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-19T16:19:59.116Z"
+    }
+  ]
+}

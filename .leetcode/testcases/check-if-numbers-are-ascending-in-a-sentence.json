@@ -1,0 +1,30 @@
+{
+  "questionFrontendId": "2042",
+  "titleSlug": "check-if-numbers-are-ascending-in-a-sentence",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "\"1 box has 3 blue 4 red 6 green and 12 yellow marbles\"",
+      "expectedOutput": "true",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:45:04.610Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "\"hello world 5 x 5\"",
+      "expectedOutput": "false",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:45:04.610Z"
+    },
+    {
+      "id": "example-3",
+      "name": "Example 3",
+      "input": "\"sunset is at 7 51 pm overnight lows will be in the low 50 and 60 s\"",
+      "expectedOutput": "false",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:45:04.610Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "questionFrontendId": "2124",
+  "titleSlug": "check-if-all-as-appears-before-all-bs",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "\"aaabbb\"",
+      "expectedOutput": "true",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:41:48.565Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "\"abab\"",
+      "expectedOutput": "false",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:41:48.565Z"
+    },
+    {
+      "id": "example-3",
+      "name": "Example 3",
+      "input": "\"bbb\"",
+      "expectedOutput": "true",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T21:41:48.565Z"
+    }
+  ]
+}

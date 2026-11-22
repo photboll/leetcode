@@ -1,0 +1,30 @@
+{
+  "questionFrontendId": "32",
+  "titleSlug": "longest-valid-parentheses",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "\"(()\"",
+      "expectedOutput": "2",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T22:33:27.488Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "\")()())\"",
+      "expectedOutput": "4",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T22:33:27.488Z"
+    },
+    {
+      "id": "example-3",
+      "name": "Example 3",
+      "input": "\"\"",
+      "expectedOutput": "0",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-22T22:33:27.488Z"
+    }
+  ]
+}
