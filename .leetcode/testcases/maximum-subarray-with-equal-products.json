@@ -1,0 +1,27 @@
+{
+  "questionFrontendId": "3411",
+  "titleSlug": "maximum-subarray-with-equal-products",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "[1,2,1,2,1,1,1]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-24T17:27:43.232Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "[2,3,4,5,6]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-24T17:27:43.232Z"
+    },
+    {
+      "id": "example-3",
+      "name": "Example 3",
+      "input": "[1,2,3,1,4,5,1]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-24T17:27:43.232Z"
+    }
+  ]
+}
