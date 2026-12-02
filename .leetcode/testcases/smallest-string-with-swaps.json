@@ -1,0 +1,30 @@
+{
+  "questionFrontendId": "1202",
+  "titleSlug": "smallest-string-with-swaps",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "\"dcab\"\n[[0,3],[1,2]]",
+      "expectedOutput": "\"bacd\"\nExplaination: \nSwap s[0] and s[3], s = \"bcad\"\nSwap s[1] and s[2], s = \"bacd\"",
+      "isFailedSubmission": false,
+      "createdAt": "2026-12-02T15:59:21.879Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "\"dcab\"\n[[0,3],[1,2],[0,2]]",
+      "expectedOutput": "\"abcd\"\nExplaination: \nSwap s[0] and s[3], s = \"bcad\"\nSwap s[0] and s[2], s = \"acbd\"\nSwap s[1] and s[2], s = \"abcd\"",
+      "isFailedSubmission": false,
+      "createdAt": "2026-12-02T15:59:21.879Z"
+    },
+    {
+      "id": "example-3",
+      "name": "Example 3",
+      "input": "\"cba\"\n[[0,1],[1,2]]",
+      "expectedOutput": "\"abc\"\nExplaination: \nSwap s[0] and s[1], s = \"bca\"\nSwap s[1] and s[2], s = \"bac\"\nSwap s[0] and s[1], s = \"abc\"",
+      "isFailedSubmission": false,
+      "createdAt": "2026-12-02T15:59:21.879Z"
+    }
+  ]
+}

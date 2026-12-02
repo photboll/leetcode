@@ -1,0 +1,30 @@
+{
+  "questionFrontendId": "2559",
+  "titleSlug": "count-vowel-strings-in-ranges",
+  "testcases": [
+    {
+      "id": "example-1",
+      "name": "Example 1",
+      "input": "[\"aba\",\"bcb\",\"ece\",\"aa\",\"e\"]\n[[0,2],[1,4],[1,1]]",
+      "expectedOutput": "[2,3,0]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-29T14:27:01.755Z"
+    },
+    {
+      "id": "example-2",
+      "name": "Example 2",
+      "input": "[\"a\",\"e\",\"i\"]\n[[0,2],[0,1],[2,2]]",
+      "expectedOutput": "[3,2,1]",
+      "isFailedSubmission": false,
+      "createdAt": "2026-11-29T14:27:01.755Z"
+    },
+    {
+      "id": "failed-1795962961169",
+      "name": "🚨 Wrong Answer #1 (15:36)",
+      "input": "[\"bzmxvzjxfddcuznspdcbwiojiqf\",\"mwguoaskvramwgiweogzulcinycosovozppl\",\"uigevazgbrddbcsvrvnngfrvkhmqszjicpieahs\",\"uivcdsboxnraqpokjzaayedf\",\"yalc\",\"bbhlbmpskgxmxosft\",\"vigplemkoni\",\"krdrlctodtmprpxwditvcps\",\"gqjwokkskrb\",\"bslxxpabivbvzkozzvdaykaatzrpe\",\"qwhzcwkchluwdnqjwhabroyyxbtsrsxqjnfpadi\",\"siqbezhkohmgbenbkikcxmvz\",\"ddmaireeouzcvffkcohxus\",\"kjzguljbwsxlrd\",\"gqzuqcljvcpmoqlnrxvzqwoyas\",\"vadguvpsubcwbfbaviedr\",\"nxnorutztxfnpvmukpwuraen\",\"imgvujjeygsiymdxp\",\"rdzkpk\",\"cuap\",\"qcojjumwp\",\"pyqzshwykhtyzdwzakjejqyxbganow\",\"cvxuskhcloxykcu\",\"ul\",\"axzscbjajazvbxffrydajapweci\"]\n[[4, 4],[6, 17],[10, 17],[9, 18],[17, 22],[5, 23],[2, 5],[17, 21],[5, 17],[4, 8],[7, 17],[16, 19],[7, 12],[9, 20],[13, 23],[1, 5],[19, 19]]",
+      "expectedOutput": "[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "isFailedSubmission": true,
+      "createdAt": "2026-11-29T14:36:01.168Z"
+    }
+  ]
+}
